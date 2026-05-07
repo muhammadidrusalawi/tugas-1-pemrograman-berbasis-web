@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Informasi Bahan Ajar | Sistem Informasi Bahan Ajar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+    <div class="dashboard-container">
+        <div id="sidebarOverlay" class="sidebar-overlay"></div>
+
+        <div class="navbar-container">
+            <header class="navbar-menu">
+                <nav class="nav-list">
+                    <div style="display: flex; align-items: center; gap: 0.5rem;">
+                        <img src="assets/logo-ut.png" alt="logo" style="width: 3.5rem; flex-shrink: 0;" />
+                        <div style="display: flex; flex-direction: column;">
+                            <span style="font-weight: 600; color: #2563eb;">Universitas Terbuka</span>
+                            <span style="font-size: 0.75rem; font-weight: 500; color: #111827;">Making Higher Education Open to All</span>
+                        </div>
+                    </div>
+                    <a href="dashboard.html">Dashboard</a>
+                    <a href="stock.html">Informasi Bahan Ajar</a>
+                    <a href="tracking.html">Tracking Pengiriman</a>
+                </nav>
+                <button class="hamburger" id="hamburgerBtn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu-icon lucide-menu"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg>
+                </button>
+                <div id="userMenuDropdown"></div>
+            </header>
+        </div>
+
+        <aside id="sidebar" class="sidebar">
+            <div class="sidebar-header">
+                <div style="display: flex; align-items: center; gap: 0.5rem;">
+                    <img src="assets/logo-ut.png" alt="logo" style="width: 3.5rem; flex-shrink: 0;" />
+                    <div style="display: flex; flex-direction: column;">
+                        <span style="font-weight: 600; color: #2563eb;">Universitas Terbuka</span>
+                        <span style="font-size: 0.75rem; font-weight: 500; color: #111827;">Making Higher Education Open to All</span>
+                    </div>
+                </div>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="dashboard.html">Dashboard</a>
+                <a href="stock.html">Informasi Bahan Ajar</a>
+                <a href="tracking.html">Tracking Pengiriman</a>
+            </nav>
+            <div class="logout-wrapper">
+                <button class="logout-button" id="sidebarLogoutBtn">Logout</button>
+            </div>
+        </aside>
+
+        <div class="book-container">
+            <div class="add-book">Tambah Bahan Ajar</div>
+            <div id="list-data"></div>
+        </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script type="module" src="js/script.js"></script>
+</body>
+</html>
